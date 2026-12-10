@@ -559,3 +559,19 @@ html { scroll-behavior: smooth; scroll-padding-top: 84px; background: #2C364C; }
 .show-plate { border: 0; box-shadow: none; background: var(--ink); padding: 10px 22px 15px; isolation: isolate; }
 .show-plate::before { content: ""; position: absolute; inset: 4px 4px 9px 4px; z-index: -1;
   background: var(--purple); border-radius: 10px; }
+/* Privacy dài: tóm tắt, mục lục, bảng dữ liệu, tiêu đề phụ */
+.legal-doc h3 { font-size: 1.05rem; margin: 20px 0 6px; color: var(--ink); }
+.legal-doc h2[id], .legal-doc h3[id] { scroll-margin-top: 80px; }
+.legal-doc .legal-summary { margin: 8px 0 22px; padding: 16px 20px; border-radius: 14px; background: #fff8df; border: 2px solid #f0dd9c; }
+.legal-doc .legal-summary h2 { margin: 0 0 6px; padding: 0; border: 0; font-size: 1.1rem; }
+.legal-doc .legal-summary ul { margin: 0; }
+.legal-doc .legal-toc { margin: 0 0 8px; padding: 14px 20px; border-radius: 14px; background: #f6f3ff; }
+.legal-doc .legal-toc p { margin: 0 0 4px; font-weight: 700; color: var(--ink); }
+.legal-doc .legal-toc ol { margin: 0; columns: 2; column-gap: 28px; }
+.legal-doc .legal-toc li { margin: 2px 0; break-inside: avoid; }
+.legal-doc .table-wrap { overflow-x: auto; margin: 12px 0 16px; }
+.legal-doc table { width: 100%; border-collapse: collapse; font-size: .95rem; line-height: 1.55; }
+.legal-doc th, .legal-doc td { text-align: left; vertical-align: top; padding: 9px 12px; border: 1px solid #e7dcc4; color: #3a4255; }
+.legal-doc th { background: #f4efe2; color: var(--ink); font-weight: 700; }
+.legal-doc .note { padding: 10px 14px; border-left: 4px solid #b9a7f0; background: #faf8ff; border-radius: 0 10px 10px 0; }
+@media (max-width: 719px) { .legal-doc .legal-toc ol { columns: 1; } .legal-doc table { font-size: .9rem; } }
