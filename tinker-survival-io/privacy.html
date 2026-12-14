@@ -32,7 +32,7 @@
       <nav class="legal-tabs" aria-label="Legal"><a href="privacy.html" aria-current="page">Privacy</a><a href="terms.html">Terms</a><a href="delete-account.html">Delete account</a></nav>
       <article class="card plain legal-doc">
         <h1 class="legal-title">Privacy Policy — Tinker Survival IO</h1>
-        <p class="meta">Last updated: December 10, 2026</p>
+        <p class="meta">Last updated: December 14, 2026</p>
 
   <p>This Privacy Policy explains what information StorknStork ("we", "us", "our") collects when you play
   <strong>Tinker Survival IO</strong> (the "Game") on Android or iPhone, why we collect it, who we share it with, how long we keep
@@ -146,8 +146,6 @@
     <li>Contacts, photos, files, camera or microphone.</li>
     <li>Payment or card details. The Game has no in-app purchases.</li>
     <li>Messages or chat. The Game has no chat between players.</li>
-    <li>On iPhone, your device's advertising identifier (IDFA). The Game does not ask for App Tracking Transparency permission and does
-      not track you across other companies' apps or websites.</li>
   </ul>
 
   <h2 id="use">5. How and why we use information</h2>
@@ -224,7 +222,7 @@
   rewards or a temporary speed boost. There are no banners and no ads that appear on their own. If you never tap a rewarded-ad button,
   no ad is shown.</p>
   <p>When you watch an ad, Google AdMob may collect your IP address, device type and settings, operating system, app information,
-  advertising identifier where available (Android only), and how you interacted with the ad. When the ad finishes, AdMob sends our server
+  your advertising identifier where available (on Android, the Android advertising ID; on iPhone, the IDFA only if you allow tracking, see 7.3), and how you interacted with the ad. When the ad finishes, AdMob sends our server
   a confirmation with a transaction code so we can give you the reward exactly once.</p>
 
   <h3>7.2 Personalized and non-personalized ads</h3>
@@ -238,14 +236,17 @@
   <ul>
     <li><strong>Android:</strong> Settings → Google → Ads (or Settings → Privacy → Ads). There you can reset or delete your advertising ID.
       Once deleted, apps can no longer use it for personalized ads.</li>
-    <li><strong>iPhone:</strong> the Game does not request tracking permission and cannot access your IDFA. You can also review
-      Settings → Privacy &amp; Security → Tracking, and Apple Advertising settings.</li>
+    <li><strong>iPhone:</strong> the first time you open the Game, a short explanation from Google is followed by Apple's App Tracking
+      Transparency prompt. Only if you tap <strong>Allow</strong> can Google AdMob use your device's advertising identifier (IDFA) to
+      personalize ads and measure ad performance. If you tap <strong>Ask App Not to Track</strong>, the Game and AdMob cannot access your
+      IDFA and ads are not personalized using it; rewarded ads still work. You can change this at any time in Settings → Privacy &amp;
+      Security → Tracking, and review Apple Advertising settings there.</li>
   </ul>
 
   <h2 id="analytics">8. Analytics and crash reports</h2>
-  <h3>8.1 Usage analytics (Android)</h3>
+  <h3>8.1 Usage analytics (Android and iPhone)</h3>
   <p>Usage analytics helps us answer questions like "Is stage 3 too hard?" or "Do players understand the tutorial?". It uses Google
-  Analytics for Firebase. It is currently used in the Android version only.</p>
+  Analytics for Firebase, in both the Android and iPhone versions.</p>
   <p><strong>When it is on:</strong></p>
   <ul>
     <li>In regions where the law requires consent (such as the EEA and the UK), analytics stays <strong>off until you turn it on</strong>.</li>
