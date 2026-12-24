@@ -66,8 +66,7 @@
 (function () {
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (reduce || !('IntersectionObserver' in window)) return;
-  var SEL = '.section-title, .card.row, .show-frame, .show-card, .showcase-cta, .updates-latest, .see-all, ' +
-            '.card.plain.about, .value, .community, .about-cta, .legal-tabs, .legal-doc, .updates-intro, .updates-all .update';
+  var SEL = '.sec h2, .sec .lead, .fuse, .updates-latest, .updates-all .update';
   var all = Array.prototype.slice.call(document.querySelectorAll(SEL));
   // Bỏ phần tử nằm trong một phần tử khác cũng được chọn (tránh hiện 2 lần)
   var els = all.filter(function (el) {
