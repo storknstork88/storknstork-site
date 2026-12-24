@@ -2,15 +2,15 @@
 // CỬA HÀNG — bật nút tải game ở đây, không cần sửa HTML.
 //   live: false  => nút hiện "COMING SOON ON ..." + nhãn "Soon!", không bấm được
 //   live: true   => nút "GET IT ON / Download on the ..." mở link url
-// Khi game lên store: đổi live thành true (và điền url cho App Store).
+// App Store đứng trước và dùng badge chính thức nguyên bản (quy định của Apple).
 // Nút nổi "Play" trên điện thoại chỉ hiện khi có ít nhất 1 store live;
 // máy iPhone/iPad ưu tiên App Store, máy khác ưu tiên Google Play.
 // =====================================================================
 window.TSIO_STORES = [
-  { id: "googleplay", name: "Google Play", liveTop: "GET IT ON", live: false,
-    url: "https://play.google.com/store/apps/details?id=com.storknstork.tinkersurvivalio" },
-  { id: "appstore", name: "App Store", liveTop: "Download on the", live: false,
-    url: "" } // PLACEHOLDER: điền link App Store khi có
+  { id: "appstore", name: "App Store", liveTop: "Download on the", live: true, badge: "img/badge-app-store.svg",
+    url: "https://apps.apple.com/app/id6822688407" },
+  { id: "googleplay", name: "Google Play", liveTop: "GET IT ON", live: true, badge: "img/badge-google-play.png",
+    url: "https://play.google.com/store/apps/details?id=com.storknstork.tinkersurvivalio" }
 ];
 
 // ---- Hiển thị (không cần sửa) ----
@@ -28,6 +28,9 @@ window.TSIO_STORES = [
   function badge(s, lg) {
     var cls = 'gp-badge store-' + esc(s.id) + (lg ? ' gp-badge-lg' : '');
     var inner = (ICON[s.id] || '') + '<span><small>' + (isLive(s) ? esc(s.liveTop) : 'COMING SOON ON') + '</small><b>' + esc(s.name) + '</b></span>';
+    if (isLive(s) && s.badge) {
+      return '<a class="store-badge store-badge-' + esc(s.id) + '" href="' + esc(s.url) + '" target="_blank" rel="noopener"><img src="' + esc(s.badge) + '" alt="' + esc(s.liveTop + ' ' + s.name) + '"></a>';
+    }
     if (isLive(s)) {
       return '<a class="' + cls + '" href="' + esc(s.url) + '" target="_blank" rel="noopener" aria-label="' + esc(s.liveTop + ' ' + s.name) + '">' + inner + '</a>';
     }

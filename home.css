@@ -575,3 +575,9 @@ html { scroll-behavior: smooth; scroll-padding-top: 84px; background: #2C364C; }
 .legal-doc th { background: #f4efe2; color: var(--ink); font-weight: 700; }
 .legal-doc .note { padding: 10px 14px; border-left: 4px solid #b9a7f0; background: #faf8ff; border-radius: 0 10px 10px 0; }
 @media (max-width: 719px) { .legal-doc .legal-toc ol { columns: 1; } .legal-doc table { font-size: .9rem; } }
+
+/* Badge cửa hàng chính thức: không đổi màu, nghiêng hay hiệu ứng. PNG Google có sẵn viền trong suốt nên bù bằng margin âm. */
+.store-badge { display: block; line-height: 0; border-radius: 10px; }
+.store-badge img { display: block; height: 60px; width: auto; }
+.store-badge-googleplay img { height: 89px; margin: -14.5px; }
+@media (max-width: 480px) { .store-badge img { height: 50px; } .store-badge-googleplay img { height: 74px; margin: -12px; } }

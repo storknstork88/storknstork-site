@@ -12,7 +12,7 @@ window.TSIO_UPDATES = [
     date: null, // PLACEHOLDER: điền ngày phát hành thật khi ship, ví dụ "2026-12-15"
     title: "Launch day",
     items: [
-      ["new", "First public release on Google Play."],
+      ["new", "First public release on the App Store and Google Play."],
       ["new", "Survive stages full of zombies and bosses."],
       ["new", "Fuse plant weapons into powerful new forms."],
       ["new", "Upgrade your gear and unlock new stages."]
