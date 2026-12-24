@@ -105,15 +105,11 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
 .horde { background: linear-gradient(var(--sky), var(--sky-l) 70%); color: #fff; padding-bottom: 0; overflow: hidden; text-align: center; }
 .horde h2 { color: #fff; font-size: calc(var(--h2) * 1.2); margin: 0 auto 32px; }
 .horde .lead { margin: -20px auto 26px; } .horde .store-row { justify-content: center; }
-.mob { display: flex; justify-content: center; align-items: flex-end; margin-top: 44px; padding: 0 0 26px;
-  background: linear-gradient(transparent calc(100% - 74px), #3d7a45 calc(100% - 74px)); }
-.mob img { position: relative; z-index: 1; flex: none; height: 170px; width: auto; max-width: none; margin: 0 -4px; }
-.mob .m-muscle_chef { z-index: 0; height: 330px; margin: 0 -34px 26px; }
-.mob .m-smasher { z-index: 0; height: 280px; margin: 0 -30px 26px; }
-.mob .m-graveyard_hound { height: 118px; transform: scaleX(-1); }
+/* Cảnh bầy zombie: một ảnh nền trong suốt, phần giữa có hai boss luôn nằm trong khung (Tools/WebArt/horde_scene.py) */
+.mob { margin-top: 8px; }
+.mob img { display: block; width: 100%; height: clamp(400px, 39.17vw, 660px); object-fit: cover; object-position: 50% 100%; }
 @media (max-width: 899px) {
-  .horde .lead { margin: -16px auto 22px; } .mob { margin-top: 30px; } .mob img { height: 104px; }
-  .mob .m-muscle_chef { height: 200px; margin: 0 -26px 20px; } .mob .m-smasher { height: 168px; margin: 0 -22px 20px; } .mob .m-graveyard_hound { height: 72px; }
+  .horde .lead { margin: -16px auto 22px; } .mob { margin-top: 0; } .mob img { height: 330px; object-position: 50.5% 100%; }
 }
 
 /* Tin mới + studio */
