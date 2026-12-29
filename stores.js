@@ -15,6 +15,7 @@
 // APPLE_PT: provider token lấy từ App Store Connect (Analytics > Campaigns > +).
 // Để trống => link App Store giữ nguyên, không gắn nhãn.
 window.TSIO_APPLE_PT = "";
+// Trang nằm trong thư mục con (vd press.html) đặt window.TSIO_BASE = "../" trước file này để ảnh nút đúng đường dẫn.
 
 window.TSIO_STORES = [
   { id: "appstore", name: "App Store", liveTop: "Download on the", live: true, badge: "img/badge-app-store.svg",
@@ -64,7 +65,7 @@ window.TSIO_STORES = [
     var cls = 'gp-badge store-' + esc(s.id) + (lg ? ' gp-badge-lg' : '');
     var inner = (ICON[s.id] || '') + '<span><small>' + (isLive(s) ? esc(s.liveTop) : 'COMING SOON ON') + '</small><b>' + esc(s.name) + '</b></span>';
     if (isLive(s) && s.badge) {
-      return '<a class="store-badge store-badge-' + esc(s.id) + '" href="' + esc(s.url) + '" target="_blank" rel="noopener"><img src="' + esc(s.badge) + '" alt="' + esc(s.liveTop + ' ' + s.name) + '"></a>';
+      return '<a class="store-badge store-badge-' + esc(s.id) + '" href="' + esc(s.url) + '" target="_blank" rel="noopener"><img src="' + esc((window.TSIO_BASE || '') + s.badge) + '" alt="' + esc(s.liveTop + ' ' + s.name) + '"></a>';
     }
     if (isLive(s)) {
       return '<a class="' + cls + '" href="' + esc(s.url) + '" target="_blank" rel="noopener" aria-label="' + esc(s.liveTop + ' ' + s.name) + '">' + inner + '</a>';

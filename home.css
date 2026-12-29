@@ -171,6 +171,18 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
   .doc .legal-toc ol { columns: 1; } .doc .legal-summary { padding: 18px 18px 10px; }
 }
 
+/* ---- Trang Press kit ---- */
+.press .press-dl { display: inline-block; padding: 13px 26px; border-radius: 999px; background: var(--accent); color: var(--deep); font-weight: 600; line-height: 1.2; text-decoration: none; }
+.press .social-main { color: #fff; } .press .social-btn { color: var(--text); }
+.press th { width: 9em; }
+.press .press-video { width: min(280px, 100%); height: auto; aspect-ratio: 9 / 16; border-radius: 16px; background: #3c7a50; margin: 0 0 12px; }
+.press-shots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.press-shots img { width: 100%; height: auto; border-radius: 12px; }
+.press-art { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 24px; }
+.press-art figure { margin: 0; } .press-art img { height: 150px; width: 100%; object-fit: contain; object-position: 0 50%; }
+.press-art figcaption { margin-top: 10px; } .press-art figcaption a { display: inline-block; margin-right: 14px; }
+@media (max-width: 640px) { .press-shots { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } .press-art img { height: 100px; } .press th { width: 7em; } }
+
 /* ---- Chân trang ---- */
 .foot { background: var(--deep); color: #dfe5ff; text-align: center; padding: 36px 20px 40px; }
 .foot p { margin: 0 0 12px; } .foot a { color: #fff; margin: 0 8px; }
